@@ -1,0 +1,20 @@
+# Local data, environments and generated analysis outputs
+/data/
+/outputs/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+# Private review material must not enter a public export
+/private_portfolio_archive/
+/tools/
+*.log
+*.pem
+*.key
+.Rhistory
+.RData

@@ -1,0 +1,13 @@
+# Direct analysis and notebook dependencies.
+# For the tested Python 3.11.2 versions, use requirements-tested.txt.
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+joblib
+threadpoolctl
+ipython
+jupyterlab
+ipykernel

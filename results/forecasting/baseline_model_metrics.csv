@@ -1,0 +1,8 @@
+lag,model,best_parameters,cv_rmse_mwh,test_rmse_mwh
+LY,Elastic Net,"{""alpha"": 0.01, ""l1_ratio"": 0.5}",169936.697245,216686.978339
+LY,KNN,"{""n_neighbors"": 4}",233686.670502,316412.756052
+LY,Random forest,"{""max_features"": 21, ""min_samples_leaf"": 1}",165357.930522,239180.449625
+LM,Elastic Net,"{""alpha"": 0.1, ""l1_ratio"": 0.99}",251864.681432,281310.008443
+LM,KNN,"{""n_neighbors"": 1}",229007.341425,292291.522713
+LM,Random forest,"{""max_features"": 21, ""min_samples_leaf"": 1}",169059.845843,242750.149046
+LY,Naive (last-year sales),,,234301.246986
