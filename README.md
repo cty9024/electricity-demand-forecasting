@@ -15,6 +15,12 @@ signals improve those forecasts? A three-person machine learning project coverin
   model-dependent: KNN got worse.
 - **State profiles:** K-means grouped states into 13 smaller, colder economies and
   35 larger, warmer ones (silhouette 0.288); separation is modest.
+  
+## My Contributions
+
+I led the **PCA, clustering analysis, and data-center extension**: lagged data-center features,
+trajectory forecasts, and matched predictive comparisons. Teammates led supervised forecasting,
+data preparation, EDA, and AI skill development (see below). The team reviewed all parts together.
 
 ## Results
 
@@ -56,18 +62,10 @@ signals improve those forecasts? A three-person machine learning project coverin
   12 expanding monthly validation folds in 2024 and tested on a 2025 holdout. Scaling is
   fitted within folds.
 - **PCA:** Eight standardized state-level features (2021-2023).
-- **K-means:** Log GDP and households, three employment intensities, degree days, and price;
-  K = 2-8, 50 starts, seed 42. Run through an AI analysis skill ([skills/SKILL.md](skills/SKILL.md)),
-  separately from the PCA scores.
+- **K-means:** Eight standardized state-level features (log GDP, log households, three employment intensities with food/lodging logged, degree days, and price); K = 2-8, 50 starts, seed 42. Run through an AI analysis skill ([skills/SKILL.md](skills/SKILL.md)), separately from the PCA scores.
 - **Data-center extension:** Lagged data-center features compared against baselines on identical
   matched observations. Forecasts of data-center growth using the last observed value beat
   linear and quadratic trends.
-
-## My Contributions
-
-I led the **PCA, clustering analysis, and data-center extension**: lagged data-center features,
-trajectory forecasts, and matched predictive comparisons. Teammates led supervised forecasting,
-data preparation, EDA, and AI skill development (see below). The team reviewed all parts together.
 
 ## Limitations
 
